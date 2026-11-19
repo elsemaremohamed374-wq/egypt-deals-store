@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إدارة EGYPT DEALS</title>
+<style>
+:root{
+  --bg:#0b1420;--panel:#111e2e;--gold:#e9b943;
+  --text:#fff;--muted:#aab5c2;--border:#344254;
+}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;background:var(--bg);color:var(--text);font-family:Arial,Tahoma,sans-serif}
+.container{max-width:1050px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.logo{font-size:24px;font-weight:bold;color:var(--gold)}
+a{color:var(--gold);text-decoration:none}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:18px}
+h2{font-size:19px;color:var(--gold);margin:0 0 16px}
+.notice{background:#17283a;border-right:4px solid var(--gold);padding:13px;line-height:1.8;margin-bottom:18px;color:#dce4ed}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:#0b1420;border:1px solid var(--border);border-radius:10px;padding:15px;text-align:center}
+.stat strong{display:block;font-size:25px;color:var(--gold);margin-bottom:7px}
+.stat span{font-size:13px;color:var(--muted)}
+.category-stats{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.category-stat{background:#263b52;border-radius:20px;padding:8px 12px;font-size:13px}
+label{display:block;margin:13px 0 7px;color:#dce4ed;font-size:14px}
+input,select,textarea{
+ width:100%;padding:12px;border:1px solid #405168;border-radius:8px;
+ background:#0b1420;color:white;font-size:15px;outline:none
+}
+textarea{min-height:85px;resize:vertical}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.check{display:flex;align-items:center;gap:10px;margin:16px 0}
+.check input{width:auto}
+button{border:0;border-radius:8px;padding:11px 15px;font-weight:bold;cursor:pointer;font-size:14px}
+.primary{background:var(--gold);color:#111}
+.secondary{background:#263b52;color:white}
+.danger{background:#8d2525;color:white}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.toolbar{display:grid;grid-template-columns:1fr 190px;gap:10px;margin-bottom:15px}
+.product{border:1px solid var(--border);border-radius:10px;padding:13px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.product-info{flex:1;min-width:180px}
+.product-title{font-weight:bold;line-height:1.7}
+.product-meta{color:var(--muted);font-size:12px;margin-top:7px;line-height:1.8}
+.product-buttons{display:flex;gap:7px;flex-wrap:wrap}
+.empty{color:var(--muted);padding:18px;text-align:center}
+#message{color:var(--gold);line-height:1.8;margin-top:12px}
+@media(max-width:550px){
+ body{padding:10px}.panel{padding:13px}
+ .grid{grid-template-columns:1fr}
+ .toolbar{grid-template-columns:1fr}
+ .stats{gap:6px}.stat{padding:11px 5px}
+ .stat strong{font-size:21px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+ <div class="logo">EGYPT DEALS</div>
+ <a href="./index.html">العودة للمتجر ←</a>
+</header>
+
+<div class="notice">
+ <strong>لوحة إدارة المتجر</strong><br>
+ أضف المنتجات وعدّلها وابحث عنها وتابع أعداد المنتجات في كل قسم.
+ التغييرات محلية حتى تصدّر الملف وترفعه إلى GitHub.
+</div>
+
+<section class="panel">
+ <h2>إحصائيات المتجر</h2>
+ <div class="stats">
+  <div class="stat"><strong id="totalCount">0</strong><span>إجمالي المنتجات</span></div>
+  <div class="stat"><strong id="featuredCount">0</strong><span>منتجات الرئيسية</span></div>
+  <div class="stat"><strong id="categoryCount">0</strong><span>الأقسام المستخدمة</span></div>
+ </div>
+ <div class="category-stats" id="categoryStats"></div>
+</section>
+
+<section class="panel">
+ <h2 id="formTitle">إضافة منتج جديد</h2>
+
+ <form id="productForm">
+  <label>معرّف المنتج ID</label>
+  <input id="id" placeholder="مثال: product-002" required>
+
+  <label>اسم المنتج</label>
+  <textarea id="title" required></textarea>
+
+  <div class="grid">
+   <div>
+    <label>القسم</label>
+    <select id="category">
+     <option value="electronics">إلكترونيات</option>
+     <option value="fashion">ملابس وأزياء</option>
+     <option value="home">أجهزة منزلية</option>
+     <option value="accessories">إكسسوارات</option>
+     <option value="beauty">مكياج وتجميل</option>
+    </select>
+   </div>
+   <div>
+    <label>السعر الحالي</label>
+    <input id="price" placeholder="55 جنيه" required>
+   </div>
+   <div>
+    <label>السعر القديم</label>
+    <input id="oldPrice" placeholder="100 جنيه">
+   </div>
+   <div>
+    <label>الخصم</label>
+    <input id="discount" placeholder="خصم 45%">
+   </div>
+   <div>
+    <label>التقييم</label>
+    <input id="rating" placeholder="4.5/5">
+   </div>
+   <div>
+    <label>عدد التقييمات</label>
+    <input id="reviews" placeholder="100 تقييم">
+   </div>
+  </div>
+
+  <label>روابط الصور (كل رابط في سطر)</label>
+  <textarea id="images" placeholder="./product-1.jpg&#10;./product-2.jpg"></textarea>
+
+  <label>رابط أمازون</label>
+  <input id="amazonUrl" type="url" placeholder="https://link.amazon/...">
+
+  <label class="check">
+   <input id="featured" type="checkbox">
+   عرض المنتج في الصفحة الرئيسية
+  </label>
+
+  <div class="actions">
+   <button class="primary" type="submit" id="saveButton">حفظ المنتج</button>
+   <button class="secondary" type="button" id="cancelButton">إلغاء التعديل</button>
+   <button class="secondary" type="reset">مسح الحقول</button>
+  </div>
+ </form>
+ <div id="message"></div>
+</section>
+
+<section class="panel">
+ <h2>إدارة المنتجات</h2>
+
+ <div class="toolbar">
+  <input id="search" type="search" placeholder="ابحث باسم المنتج أو ID...">
+  <select id="filter">
+   <option value="all">كل الأقسام</option>
+   <option value="electronics">إلكترونيات</option>
+   <option value="fashion">ملابس وأزياء</option>
+   <option value="home">أجهزة منزلية</option>
+   <option value="accessories">إكسسوارات</option>
+   <option value="beauty">مكياج وتجميل</option>
+  </select>
+ </div>
+
+ <div id="resultCount"></div>
+ <div id="productList"></div>
+
+ <div class="actions">
+  <button class="primary" id="exportButton">تصدير products.js</button>
+ </div>
+</section>
+
+</div>
+
+<script src="./products.js"></script>
+
+<script>
+"use strict";
+
+if(!Array.isArray(window.ED_PRODUCTS)){
+ alert("تعذر تحميل قاعدة المنتجات. راجع ملف products.js.");
+ throw new Error("ED_PRODUCTS is missing");
+}
+
+let products=JSON.parse(JSON.stringify(ED_PRODUCTS));
+let editingIndex=-1;
+
+const $=id=>document.getElementById(id);
+
+const categoryNames={
+ electronics:"إلكترونيات",
+ fashion:"ملابس وأزياء",
+ home:"أجهزة منزلية",
+ accessories:"إكسسوارات",
+ beauty:"مكياج وتجميل"
+};
+
+function normalize(value){
+ return String(value??"").toLowerCase().trim()
+ .replace(/[أإآ]/g,"ا").replace(/ة/g,"ه")
+ .replace(/ى/g,"ي");
+}
+
+function escapeHTML(value){
+ return String(value??"").replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+ })[c]);
+}
+
+function message(text){$("message").textContent=text;}
+
+function updateStats(){
+ const counts={};
+ products.forEach(p=>{
+  counts[p.category]=(counts[p.category]||0)+1;
+ });
+ $("totalCount").textContent=products.length;
+ $("featuredCount").textContent=products.filter(p=>p.featured===true).length;
+ $("categoryCount").textContent=Object.keys(counts).length;
+
+ $("categoryStats").innerHTML=Object.entries(categoryNames)
+ .map(([key,name])=>
+  `<span class="category-stat">${name}: ${counts[key]||0}</span>`
+ ).join("");
+}
+
+function renderProducts(){
+ updateStats();
+
+ const query=normalize($("search").value);
+ const category=$("filter").value;
+
+ const visible=products.map((p,index)=>({p,index})).filter(({p})=>{
+  const matchesText=normalize(p.title+" "+p.id).includes(query);
+  const matchesCategory=category==="all"||p.category===category;
+  return matchesText&&matchesCategory;
+ });
+
+ $("resultCount").textContent="النتائج: "+visible.length;
+
+ if(!visible.length){
+  $("productList").innerHTML='<div class="empty">لا توجد منتجات مطابقة.</div>';
+  return;
+ }
+
+ $("productList").innerHTML=visible.map(({p,index})=>`
+  <div class="product">
+   <div class="product-info">
+    <div class="product-title">${escapeHTML(p.title)}</div>
+    <div class="product-meta">
+     ID: ${escapeHTML(p.id)}<br>
+     القسم: ${escapeHTML(categoryNames[p.category]||p.category)}<br>
+     السعر: ${escapeHTML(p.price)}
+     ${p.featured===true?"<br>⭐ يظهر في الرئيسية":""}
+    </div>
+   </div>
+   <div class="product-buttons">
+    <button class="secondary" data-edit="${index}">تعديل</button>
+    <button class="danger" data-delete="${index}">حذف</button>
+   </div>
+  </div>
+ `).join("");
+}
+
+function resetForm(){
+ $("productForm").reset();
+ editingIndex=-1;
+ $("formTitle").textContent="إضافة منتج جديد";
+ $("saveButton").textContent="حفظ المنتج";
+}
+
+function editProduct(index){
+ const p=products[index];
+ editingIndex=index;
+
+ $("id").value=p.id||"";
+ $("title").value=p.title||"";
+ $("category").value=p.category||"electronics";
+ $("price").value=p.price||"";
+ $("oldPrice").value=p.oldPrice||"";
+ $("discount").value=p.discount||"";
+ $("rating").value=p.rating||"";
+ $("reviews").value=p.reviews||"";
+ $("images").value=Array.isArray(p.images)?p.images.join("\n"):"";
+ $("amazonUrl").value=p.amazonUrl||"";
+ $("featured").checked=p.featured===true;
+
+ $("formTitle").textContent="تعديل المنتج";
+ $("saveButton").textContent="حفظ التعديلات";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+$("productList").addEventListener("click",event=>{
+ const edit=event.target.closest("[data-edit]");
+ const del=event.target.closest("[data-delete]");
+
+ if(edit) editProduct(Number(edit.dataset.edit));
+
+ if(del){
+  const index=Number(del.dataset.delete);
+  if(confirm("هل تريد حذف المنتج؟")){
+   products.splice(index,1);
+   if(editingIndex===index) resetForm();
+   else if(editingIndex>index) editingIndex--;
+   renderProducts();
+   message("تم حذف المنتج من القائمة المحلية.");
+  }
+ }
+});
+
+$("productForm").addEventListener("submit",event=>{
+ event.preventDefault();
+
+ const id=$("id").value.trim();
+ const title=$("title").value.trim();
+ const price=$("price").value.trim();
+ const amazonUrl=$("amazonUrl").value.trim();
+
+ if(!id||!title||!price){
+  message("أكمل الحقول المطلوبة.");
+  return;
+ }
+
+ if(products.some((p,i)=>p.id===id&&i!==editingIndex)){
+  message("معرّف المنتج مستخدم بالفعل. اختر ID مختلفًا.");
+  return;
+ }
+
+ if(amazonUrl&&!/^https:\/\/(www\.)?(amazon\.[a-z.]+|amzn\.to|link\.amazon)\//i.test(amazonUrl)){
+  message("راجع رابط أمازون.");
+  return;
+ }
+
+ const product={
+  id,
+  category:$("category").value,
+  title,
+  images:$("images").value.split("\n").map(x=>x.trim()).filter(Boolean),
+  price,
+  oldPrice:$("oldPrice").value.trim(),
+  discount:$("discount").value.trim(),
+  rating:$("rating").value.trim(),
+  reviews:$("reviews").value.trim(),
+  amazonUrl,
+  featured:$("featured").checked
+ };
+
+ if(editingIndex===-1){
+  products.push(product);
+  message("تمت إضافة المنتج محليًا.");
+ }else{
+  products[editingIndex]=product;
+  message("تم تعديل المنتج محليًا.");
+ }
+
+ resetForm();
+ renderProducts();
+});
+
+$("cancelButton").addEventListener("click",()=>{
+ resetForm();
+ message("تم إلغاء التعديل.");
+});
+
+$("productForm").addEventListener("reset",()=>{
+ if(editingIndex!==-1){
+  editingIndex=-1;
+  $("formTitle").textContent="إضافة منتج جديد";
+  $("saveButton").textContent="حفظ المنتج";
+ }
+});
+
+$("search").addEventListener("input",renderProducts);
+$("filter").addEventListener("change",renderProducts);
+
+$("exportButton").addEventListener("click",async()=>{
+ try{
+  const response=await fetch("./products.js",{cache:"no-store"});
+  if(!response.ok) throw new Error("تعذر قراءة products.js");
+
+  const original=await response.text();
+
+  const pattern=/const\s+ED_PRODUCTS\s*=\s*\[[\s\S]*?\n\];/;
+
+  if(!pattern.test(original)){
+   throw new Error("لم يتم العثور على قاعدة المنتجات بالشكل المتوقع.");
+  }
+
+  const replacement="const ED_PRODUCTS = "+
+   JSON.stringify(products,null,2)+";";
+
+  const updated=original.replace(pattern,replacement);
+
+  const blob=new Blob([updated],{type:"text/javascript;charset=utf-8"});
+  const url=URL.createObjectURL(blob);
+  const link=document.createElement("a");
+
+  link.href=url;
+  link.download="products.js";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+
+  message("تم تجهيز ملف products.js. ارفعه على GitHub بدل الملف القديم.");
+
+ }catch(error){
+  message("تعذر التصدير: "+error.message+
+   " تأكد أنك فتحت اللوحة من موقع المتجر المنشور.");
+ }
+});
+
+renderProducts();
+</script>
+</body>
+  </html>
+  
