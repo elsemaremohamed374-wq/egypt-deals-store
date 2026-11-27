@@ -1,1132 +1,500 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="-SISVpQEblM5ZlyL2SlpM6J9ZKlx0VTJKQlv87eVcDA">
-
-<title>EGYPT DEALS | أفضل العروض في مصر</title>
-<meta name="description" content="اكتشف أفضل المنتجات والعروض في مصر. إلكترونيات وملابس وأجهزة منزلية ومكياج وإكسسوارات بأسعار مميزة.">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0b1420">
-
-<link rel="icon" type="image/png" href="./logo.png">
-<link rel="apple-touch-icon" href="./logo.png">
-<link rel="manifest" href="./manifest.json">
-
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="EGYPT DEALS">
+<meta name="theme-color" content="#063f32">
+<title>MATARIA MARKET | سوق ماتاريا</title>
+<meta name="description" content="سوق ماتاريا الإلكتروني يجمع البائعين والمشترين في محافظة الدقهلية.">
 
 <style>
+*{box-sizing:border-box;margin:0;padding:0}
 :root{
- --bg:#0b1420;
- --panel:#111e2e;
- --gold:#e9b943;
- --white:#fff;
- --muted:#b9c1ce
+  --green:#075342;
+  --dark:#063b30;
+  --light:#eaf3ed;
+  --gold:#c5a66b;
+  --text:#202d27;
+  --muted:#78847d;
+  --bg:#f8faf8;
+  --white:#fff;
+  --border:#e8eee9;
 }
-
-*{
- box-sizing:border-box;
- margin:0;
- padding:0
-}
-
-html{scroll-behavior:smooth}
-
-body{
- font-family:Arial,Tahoma,sans-serif;
- background:var(--bg);
- color:var(--white)
-}
-
+body{font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text)}
+button,input{font:inherit}
+button{cursor:pointer;border:0}
 a{text-decoration:none;color:inherit}
-button,input{font-family:inherit}
-
-.container{
- width:94%;
- max-width:1450px;
- margin:auto
-}
-
-header{
- background:#0b1420;
- border-bottom:1px solid #80642d;
- position:sticky;
- top:0;
- z-index:100
-}
+.container{width:92%;max-width:1180px;margin:auto}
 
 .topbar{
- min-height:75px;
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:20px
+  background:var(--dark);
+  color:#e9f2ec;
+  text-align:center;
+  padding:8px;
+  font-size:12px;
 }
-
-.logo{
- display:flex;
- align-items:center;
- flex-shrink:0;
- color:var(--gold);
- font-size:25px;
- font-weight:900;
- letter-spacing:1px;
- white-space:nowrap
+header{
+  background:white;
+  padding:14px 4%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  box-shadow:0 3px 18px #00000008;
+  position:sticky;
+  top:0;
+  z-index:10;
 }
-
-.search{
- flex:1;
- max-width:480px;
- position:relative
+.logo-wrap{display:flex;align-items:center;gap:10px}
+.logo-mark{
+  width:47px;height:47px;
+  border-radius:14px;
+  display:grid;place-items:center;
+  color:white;
+  background:linear-gradient(145deg,#0c765b,#063b30);
+  font-size:25px;font-weight:900;
 }
-
-.search input{
- width:100%;
- padding:14px 22px;
- border-radius:30px;
- border:1px solid #ddd;
- outline:none;
- font-size:14px
-}
-
-.search button{
- position:absolute;
- left:4px;
- top:4px;
- bottom:4px;
- width:45px;
- border:0;
- border-radius:25px;
- background:var(--gold);
- cursor:pointer;
- font-size:19px
-}
-
-.header-links{
- display:flex;
- gap:22px;
- align-items:center;
- color:#eee;
- font-size:14px
-}
-
-.header-links a:hover,
-.nav-links a:hover{color:var(--gold)}
-
-nav{border-top:1px solid #202d3b}
-
-.nav-links{
- display:flex;
- justify-content:center;
- gap:35px;
- padding:15px 0;
- font-size:15px;
- font-weight:bold
-}
-
-.nav-links a.active{
- background:var(--gold);
- color:#17202c;
- padding:10px 18px;
- border-radius:12px
-}
+.logo{font-size:19px;font-weight:900;color:var(--green)}
+.logo small{display:block;font-size:10px;color:var(--muted);margin-top:4px}
+.actions{display:flex;gap:8px}
+.btn{border-radius:10px;padding:11px 14px;font-weight:bold}
+.green{background:var(--green);color:white}
+.soft{background:var(--light);color:var(--green)}
+.gold{background:var(--gold);color:#263328}
 
 .hero{
- min-height:360px;
- margin:22px auto 35px;
- border:1px solid #65512e;
- border-radius:18px;
- overflow:hidden;
- position:relative;
- display:flex;
- align-items:center;
- padding:45px;
- background:#0b1420;
- isolation:isolate
+  margin-top:25px;
+  min-height:335px;
+  padding:42px 5%;
+  background:
+    radial-gradient(circle at 85% 20%,#ffffff12 0 3px,transparent 4px),
+    linear-gradient(115deg,#052f27,#075342 60%,#11745a);
+  color:white;
+  border-radius:22px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 16px 35px #063b3020;
 }
-
-.hero-bg{
- position:absolute;
- inset:0;
- width:100%;
- height:100%;
- object-fit:contain;
- object-position:center;
- z-index:-2
-}
-
 .hero:after{
- content:"";
- position:absolute;
- inset:0;
- background:linear-gradient(
-  270deg,
-  rgba(5,12,23,.78),
-  rgba(5,12,23,.35) 42%,
-  rgba(5,12,23,.03)
- );
- z-index:-1;
- pointer-events:none
+  content:"م";
+  position:absolute;
+  left:5%;
+  top:-90px;
+  font-size:360px;
+  line-height:1;
+  font-weight:900;
+  color:#ffffff0a;
 }
-
-.hero-content{
- max-width:620px;
- position:relative;
- z-index:1
-}
-
+.hero-content{max-width:620px;position:relative;z-index:1}
 .hero-label{
- display:inline-block;
- background:var(--gold);
- color:#101827;
- padding:9px 22px;
- border-radius:12px;
- font-weight:bold;
- font-size:19px;
- margin-bottom:14px
+  display:inline-block;
+  border:1px solid #d9c18a88;
+  color:#f0d9a8;
+  border-radius:30px;
+  padding:6px 14px;
+  font-size:12px;
+  margin-bottom:15px;
 }
+.hero h1{font-size:clamp(27px,5vw,43px);line-height:1.5;margin-bottom:10px}
+.hero h1 span{color:#e2c68e}
+.hero p{line-height:2;color:#e0eee6;font-size:14px;margin-bottom:22px}
+.hero-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.hero-buttons a{padding:12px 19px;border-radius:10px;font-size:13px;font-weight:bold}
+.hero-primary{background:var(--gold);color:#243329}
+.hero-secondary{border:1px solid #ffffff80;color:white}
 
-.hero h1{
- font-size:clamp(32px,5vw,55px);
- line-height:1.5;
- font-weight:900;
- text-shadow:0 3px 10px #000
+.search{
+  display:flex;
+  max-width:650px;
+  background:white;
+  padding:5px;
+  border-radius:11px;
+  gap:5px;
+  margin-top:20px;
 }
+.search input{flex:1;min-width:0;border:0;outline:0;padding:12px;color:var(--text)}
+.search button{padding:10px 18px}
 
-.hero h1 span{color:var(--gold)}
-
-.hero p{
- color:#fff;
- font-size:17px;
- line-height:2;
- margin:10px 0 22px;
- text-shadow:0 2px 5px #000
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.benefit{
+  background:white;border:1px solid var(--border);
+  border-radius:13px;padding:15px;
+  display:flex;align-items:center;gap:10px;
 }
-
-.main-btn{
- display:inline-block;
- background:var(--gold);
- color:#121c2a;
- padding:14px 30px;
- border-radius:30px;
- font-weight:bold;
- font-size:17px;
- transition:.2s
+.benefit-icon{
+  width:42px;height:42px;border-radius:12px;
+  display:grid;place-items:center;
+  background:var(--light);font-size:21px;
 }
+.benefit strong{display:block;font-size:12px}
+.benefit small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
 
-.main-btn:hover{
- background:#ffcf5c;
- transform:translateY(-3px)
-}
+.section{margin-top:38px}
+.heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px;gap:10px}
+.heading h2{font-size:21px;color:var(--dark)}
+.heading p{font-size:11px;color:var(--muted);margin-top:5px}
 
-.section-title{
- font-size:25px;
- margin:35px 0 20px;
- padding-right:12px;
- border-right:4px solid var(--gold)
-}
-
-.categories{
- display:grid;
- grid-template-columns:repeat(4,minmax(0,1fr));
- gap:14px
-}
-
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
 .category{
- width:100%;
- min-height:135px;
- border:0;
- border-radius:14px;
- padding:20px;
- display:flex;
- flex-direction:column;
- justify-content:center;
- align-items:center;
- gap:12px;
- color:#111;
- font-size:19px;
- font-weight:bold;
- cursor:pointer;
- transition:.25s;
- text-decoration:none
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:19px 8px;
+  text-align:center;
+  cursor:pointer;
+  transition:.2s;
+  display:block;
 }
-
 .category:hover{
- transform:translateY(-5px);
- filter:brightness(1.08)
+  transform:translateY(-4px);
+  border-color:#b6d0c1;
+  box-shadow:0 9px 24px #0000000c;
+}
+.category span{
+  width:57px;height:57px;
+  border-radius:17px;
+  background:var(--light);
+  display:grid;place-items:center;
+  margin:0 auto 11px;
+  font-size:27px;
+}
+.category h3{font-size:13px;color:var(--text)}
+
+.ads-box{
+  background:linear-gradient(120deg,#eef5ef,#e5f0e8);
+  border:1px solid #dce9df;
+  border-radius:17px;
+  padding:23px;
+}
+.ads-heading{display:flex;align-items:center;gap:12px;margin-bottom:15px}
+.ads-icon{
+  width:45px;height:45px;border-radius:13px;
+  background:white;display:grid;place-items:center;font-size:22px;
+}
+.ads-heading h2{font-size:18px;color:var(--dark)}
+.ads-heading p{font-size:11px;color:var(--muted);margin-top:4px}
+.ads-empty{
+  background:#ffffffb8;
+  border:1px dashed #c5d8c9;
+  border-radius:12px;
+  text-align:center;
+  padding:22px;
+  font-size:12px;
+  line-height:2;
+  color:var(--muted);
 }
 
-.category .emoji{font-size:43px}
-.category small{font-size:13px;font-weight:normal}
-
-.cat1{background:linear-gradient(135deg,#f2b9c5,#f5e1ed)}
-.cat2{background:linear-gradient(135deg,#c2dafa,#e5f0ff)}
-.cat3{background:linear-gradient(135deg,#ffe0b4,#fff0d8)}
-.cat4{background:linear-gradient(135deg,#d6d1fa,#eeeaff)}
-.cat5{background:linear-gradient(135deg,#f4c5cf,#fbe7df)}
-.cat6{background:linear-gradient(135deg,#f5d477,#fff0b8)}
-
-.category-slider{
- position:relative;
- width:100%;
- height:260px;
- margin:30px 0;
- overflow:hidden;
- border-radius:18px;
- border:1px solid #80642d;
- background:#111e2e;
- isolation:isolate
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.product{
+  background:white;border:1px solid var(--border);
+  border-radius:15px;overflow:hidden;
+  cursor:pointer;transition:.2s;
+}
+.product:hover{transform:translateY(-3px);box-shadow:0 8px 22px #0000000c}
+.product-image{
+  height:175px;background:#eef4ef;
+  display:grid;place-items:center;
+  color:var(--green);font-size:45px;
+}
+.product-image img{width:100%;height:100%;object-fit:cover}
+.product-info{padding:14px}
+.product-info h3{font-size:14px;line-height:1.7;margin-bottom:8px}
+.price{font-weight:900;color:var(--green);font-size:18px}
+.store{font-size:11px;color:var(--muted);margin-top:8px}
+.open-product{
+  display:block;width:100%;margin-top:12px;
+  padding:11px;border-radius:9px;
+  background:var(--green);color:white;font-weight:bold;
+}
+.empty{
+  grid-column:1/-1;
+  background:white;border:1px dashed #cbdcd1;
+  border-radius:15px;padding:30px;
+  text-align:center;color:var(--muted);line-height:2;
 }
 
-.category-slide{
- position:absolute;
- inset:0;
- width:100%;
- height:100%;
- object-fit:cover;
- object-position:center;
- display:block;
- opacity:0;
- transition:opacity .8s ease-in-out;
- will-change:opacity;
- backface-visibility:hidden
+.seller-banner{
+  margin-top:38px;
+  background:linear-gradient(110deg,#102f25,#075342);
+  color:white;border-radius:17px;padding:25px;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;
 }
-
-.category-slide.is-visible{
- opacity:1;
- z-index:2
-}
-
-.category-slider img{pointer-events:none}
-
-.products{
- display:grid;
- grid-template-columns:repeat(4,minmax(0,1fr));
- gap:16px;
- margin-bottom:45px
-}
-
-.product-card{
- background:#111e2e;
- border:1px solid #344254;
- border-radius:15px;
- overflow:hidden;
- transition:.25s;
- min-width:0
-}
-
-.product-card:hover{
- transform:translateY(-5px);
- border-color:var(--gold)
-}
-
-.product-gallery{
- padding:12px;
- background:#fff
-}
-
-.main-product-image{
- width:100%;
- height:220px;
- object-fit:contain;
- display:block;
- border-radius:9px;
- background:#fff
-}
-
-.product-thumbnails{
- display:flex;
- gap:8px;
- margin-top:10px;
- justify-content:center
-}
-
-.product-thumbnail{
- width:55px;
- height:55px;
- padding:3px;
- border:2px solid #ddd;
- border-radius:8px;
- background:#fff;
- cursor:pointer;
- overflow:hidden
-}
-
-.product-thumbnail.active{border-color:#d5a52e}
-
-.product-thumbnail img{
- width:100%;
- height:100%;
- object-fit:contain
-}
-
-.product-info{padding:15px}
-
-.product-title{
- font-size:15px;
- line-height:1.8;
- min-height:80px;
- margin-bottom:10px
-}
-
-.product-rating{
- color:#ffc83d;
- font-size:13px;
- margin-bottom:12px
-}
-
-.product-price{
- display:flex;
- align-items:center;
- gap:9px;
- flex-wrap:wrap;
- margin-bottom:14px
-}
-
-.current-price{
- color:var(--gold);
- font-size:23px;
- font-weight:900
-}
-
-.old-price{
- color:#9ca6b5;
- text-decoration:line-through;
- font-size:14px
-}
-
-.discount-badge{
- background:#8d2525;
- color:#fff;
- padding:5px 9px;
- border-radius:6px;
- font-size:12px;
- font-weight:bold
-}
-
-.buy-btn{
- display:block;
- text-align:center;
- background:var(--gold);
- color:#101827;
- padding:12px;
- border-radius:9px;
- font-weight:bold;
- transition:.2s
-}
-
-.buy-btn:hover{background:#ffcf5c}
-
-.product-note{
- color:#aeb9c8;
- font-size:11px;
- line-height:1.8;
- margin-top:12px
-}
-
-.newsletter{
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:25px;
- background:#111e2e;
- border:1px solid #344254;
- border-radius:17px;
- padding:30px;
- margin:40px 0
-}
-
-.newsletter h2{
- color:var(--gold);
- margin-bottom:10px
-}
-
-.newsletter p{
- color:#d1d6de;
- line-height:1.8
-}
+.seller-banner h2{font-size:20px}
+.seller-banner p{font-size:12px;color:#d5e4dc;line-height:1.8;margin-top:6px}
+.seller-banner button{background:var(--gold);color:#243329}
 
 footer{
- background:#070d16;
- border-top:1px solid #80642d;
- padding:40px 0 20px
+  margin-top:48px;background:#092f27;
+  color:white;padding:32px 5%;line-height:2;
+}
+.footer-content{
+  max-width:1180px;margin:auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px;
+}
+footer h3{font-size:15px;color:#e2c68e;margin-bottom:10px}
+footer p,footer a{font-size:12px;color:#c9ded4}
+.footer-links{display:grid;gap:7px}
+.copyright{
+  max-width:1180px;margin:25px auto 0;
+  padding-top:15px;border-top:1px solid #ffffff20;
+  text-align:center;color:#b6c8bd;font-size:10px;
 }
 
-.footer-grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:30px;
- padding-bottom:25px
+@media(max-width:750px){
+  .categories{grid-template-columns:repeat(3,1fr)}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .benefits{grid-template-columns:1fr}
+  .footer-content{grid-template-columns:1fr 1fr}
+  .footer-about{grid-column:1/-1}
 }
-
-.footer-column h3{
- color:var(--gold);
- margin-bottom:15px
-}
-
-.footer-column a{
- display:block;
- color:#c5cbd4;
- margin:10px 0;
- font-size:14px
-}
-
-.footer-column a:hover{color:var(--gold)}
-
-.footer-bottom{
- border-top:1px solid #263342;
- padding-top:20px;
- text-align:center;
- color:#abb3bf;
- font-size:13px;
- line-height:2
-}
-
-.affiliate-note{
- color:#abb3bf;
- font-size:12px;
- line-height:1.9;
- text-align:center;
- margin:15px auto;
- max-width:850px
-}
-
-button:focus-visible,
-a:focus-visible,
-input:focus-visible{
- outline:2px solid var(--gold);
- outline-offset:3px
-}
-
-@media(max-width:850px){
-
- .topbar{
-  flex-wrap:wrap;
-  padding:15px 0
- }
-
- .logo{font-size:22px}
-
- .search{
-  order:3;
-  max-width:none;
-  flex-basis:100%
- }
-
- .header-links{
-  gap:12px;
-  font-size:12px
- }
-
- .nav-links{
-  justify-content:center;
-  gap:17px;
-  font-size:13px;
-  flex-wrap:wrap
- }
-
- .hero{
-  min-height:290px;
-  padding:28px
- }
-
- .categories{grid-template-columns:repeat(2,1fr)}
-
- .products{grid-template-columns:repeat(2,minmax(0,1fr))}
-
- .newsletter{
-  flex-direction:column;
-  text-align:center
- }
-
- .footer-grid{grid-template-columns:repeat(2,1fr)}
-}
-
-@media(max-width:600px){
- .category-slider{
-  height:170px;
-  margin:22px 0
- }
-}
-
-@media(max-width:480px){
-
- .container{width:94%}
-
- .header-links{display:none}
-
- .nav-links{
-  gap:13px;
-  font-size:12px;
-  padding:13px 0
- }
-
- .nav-links a.active{padding:8px 12px}
-
- .hero{
-  min-height:250px;
-  padding:20px;
-  margin-top:15px
- }
-
- .hero h1{font-size:29px}
- .hero p{font-size:13px}
-
- .hero-label{font-size:15px}
-
- .main-btn{
-  padding:11px 22px;
-  font-size:14px
- }
-
- .section-title{font-size:20px}
-
- .category{
-  min-height:115px;
-  font-size:15px;
-  padding:12px 5px
- }
-
- .category .emoji{font-size:32px}
-
- .products{gap:10px}
-
- .footer-grid{
-  grid-template-columns:1fr 1fr;
-  gap:15px
- }
-
- .footer-column h3{font-size:15px}
- .footer-column a{font-size:12px}
-
- .newsletter{padding:22px 15px}
-
- .main-product-image{height:160px}
-
- .product-thumbnail{
-  width:43px;
-  height:43px
- }
-
- .product-info{padding:11px}
-
- .product-title{
-  font-size:13px;
-  min-height:95px
- }
-
- .current-price{font-size:19px}
-}
-
-@media(prefers-reduced-motion:reduce){
- .category-slide{transition:none}
+@media(max-width:520px){
+  header{padding:12px 4%}
+  .logo{font-size:15px}
+  .logo-mark{width:42px;height:42px}
+  .btn{padding:9px;font-size:11px}
+  .hero{padding:28px 18px;min-height:320px}
+  .hero p{font-size:12px}
+  .categories{grid-template-columns:repeat(2,1fr);gap:10px}
+  .category{padding:16px 6px}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .product-image{height:135px}
+  .product-info{padding:10px}
+  .product-info h3{font-size:12px}
+  .price{font-size:16px}
+  .seller-banner{align-items:flex-start;flex-direction:column}
+  .heading h2{font-size:19px}
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">سوق واحد يجمع البائع والمشتري في محافظة الدقهلية</div>
+
 <header>
- <div class="container">
-
-  <div class="topbar">
-
-   <a href="index.html" class="logo">EGYPT DEALS</a>
-
-   <div class="header-links">
-    <a href="#categories">الأقسام</a>
-    <a href="#products">🛒 المنتجات</a>
-   </div>
-
-   <form class="search" id="searchForm" role="search">
-    <input
-     type="search"
-     id="searchInput"
-     placeholder="ابحث عن قسم أو منتج..."
-     aria-label="ابحث عن قسم أو منتج"
-    >
-    <button type="submit" aria-label="بحث">⌕</button>
-   </form>
-
+  <div class="logo-wrap">
+    <div class="logo-mark">م</div>
+    <div class="logo">MATARIA MARKET<small>سوق ماتاريا الإلكتروني</small></div>
   </div>
- </div>
 
- <nav>
-  <div class="container nav-links">
-   <a href="index.html" class="active">⌂ الرئيسية</a>
-   <a href="#categories">▦ الأقسام</a>
-   <a href="category.html?category=offers">🔥 العروض</a>
-   <a href="about.html">من نحن</a>
-   <a href="contact.html">✉ تواصل معنا</a>
+  <div class="actions">
+    <button class="btn soft" onclick="alert('نظام الحسابات قيد التجهيز')">حسابي</button>
+    <button class="btn green" onclick="alert('تسجيل البائعين قيد التجهيز')">ابدأ البيع</button>
   </div>
- </nav>
 </header>
 
 <main class="container">
 
- <section class="hero">
-
-  <img
-   class="hero-bg"
-   src="./hero-banner.jpg"
-   alt=""
-   aria-hidden="true"
-   onerror="this.style.display='none';"
-  >
-
+<section class="hero">
   <div class="hero-content">
+    <div class="hero-label">أهلاً بيك في سوق ماتاريا</div>
+    <h1>كل اللي بتدور عليه<br><span>في سوق واحد</span></h1>
+    <p>اكتشف منتجات ومتاجر البائعين في محافظة الدقهلية، وابحث بسهولة عن اللي محتاجه.</p>
 
-   <span class="hero-label">اكتشف</span>
+    <div class="hero-buttons">
+      <a class="hero-primary" href="#categories">اكتشف الأقسام</a>
+      <a class="hero-secondary" href="#seller">ابدأ البيع</a>
+    </div>
 
-   <h1>
-    أفضل العروض<br>
-    <span>في مصر</span>
-   </h1>
-
-   <p>
-    منتجات مميزة.. أسعار أفضل.. تجربة تسوق أسهل.
-    اكتشف اختياراتك في مكان واحد.
-   </p>
-
-   <a href="category.html?category=offers" class="main-btn">اكتشف العروض 🛒</a>
-
+    <div class="search">
+      <input id="searchInput" type="search" placeholder="بتدور على إيه؟">
+      <button class="btn green" onclick="searchProducts()">بحث</button>
+    </div>
   </div>
- </section>
+</section>
 
- <h2 class="section-title" id="categories">تسوق حسب القسم</h2>
+<section class="benefits">
+  <div class="benefit">
+    <div class="benefit-icon">🏪</div>
+    <div><strong>متاجر مستقلة</strong><small>كل بائع له متجره الخاص</small></div>
+  </div>
+  <div class="benefit">
+    <div class="benefit-icon">📍</div>
+    <div><strong>سوق الدقهلية</strong><small>تصفح منتجات المحافظة</small></div>
+  </div>
+  <div class="benefit">
+    <div class="benefit-icon">🤝</div>
+    <div><strong>تواصل مباشر</strong><small>اتفق مع البائع على التفاصيل</small></div>
+  </div>
+</section>
 
- <section class="categories">
+<section class="section" id="categories">
+  <div class="heading">
+    <div>
+      <h2>تسوق حسب القسم</h2>
+      <p>اختار القسم اللي بتدور فيه</p>
+    </div>
+  </div>
+  <div class="categories" id="categoriesList"></div>
+</section>
 
-  <a class="category cat1" href="category.html?category=electronics">
-   <div class="emoji">📱</div>
-   إلكترونيات
-   <small>اكتشف القسم ←</small>
-  </a>
+<section class="section" id="ads">
+  <div class="ads-box">
+    <div class="ads-heading">
+      <div class="ads-icon">📢</div>
+      <div>
+        <h2>إعلانات الدقهلية</h2>
+        <p>إعلانات وأخبار تهم أهل المحافظة</p>
+      </div>
+    </div>
+    <div class="ads-empty">
+      لا توجد إعلانات منشورة حاليًا.<br>
+      ستظهر هنا الإعلانات التي تديرها إدارة سوق ماتاريا.
+    </div>
+  </div>
+</section>
 
-  <a class="category cat2" href="category.html?category=fashion">
-   <div class="emoji">👕</div>
-   ملابس وأزياء
-   <small>اكتشف القسم ←</small>
-  </a>
-
-  <a class="category cat3" href="category.html?category=home">
-   <div class="emoji">🏠</div>
-   الأجهزة المنزلية
-   <small>اكتشف القسم ←</small>
-  </a>
-
-  <a class="category cat4" href="category.html?category=accessories">
-   <div class="emoji">🎧</div>
-   إكسسوارات
-   <small>اكتشف القسم ←</small>
-  </a>
-
-  <a class="category cat5" href="category.html?category=beauty">
-   <div class="emoji">💄</div>
-   المكياج والتجميل
-   <small>اكتشف القسم ←</small>
-  </a>
-
-  <a class="category cat6" href="category.html?category=offers">
-   <div class="emoji">🔥</div>
-   جميع العروض
-   <small>اكتشف كل المنتجات ←</small>
-  </a>
-
- </section>
-
- <section class="category-slider" aria-label="صور أقسام المتجر">
-
-  <img
-   id="categorySlideA"
-   class="category-slide is-visible"
-   src="./electronics-banner.jpg"
-   alt="عروض ومنتجات الإلكترونيات"
-  >
-
-  <img
-   id="categorySlideB"
-   class="category-slide"
-   src="./electronics-banner.jpg"
-   alt=""
-   aria-hidden="true"
-  >
-
- </section>
-
- <h2 class="section-title" id="products">منتجات مختارة</h2>
-
- <!-- المنتجات ستظهر تلقائياً من ملف products.js -->
- <section
-  class="products"
-  id="productList"
-  aria-live="polite"
- ></section>
-
- <section class="newsletter">
-
+<section class="seller-banner" id="seller">
   <div>
-   <h2>EGYPT DEALS</h2>
-
-   <p>
-    اكتشف المنتجات والعروض في مكان واحد.<br>
-    قريباً المزيد من العروض والمنتجات المميزة.
-   </p>
+    <h2>عندك محل أو منتجات؟</h2>
+    <p>أنشئ متجرك واعرض منتجاتك لعملاء من كل أنحاء الدقهلية.</p>
   </div>
+  <button class="btn" onclick="alert('نظام إنشاء المتاجر قيد التجهيز')">افتح متجرك</button>
+</section>
 
- </section>
+<section class="section" id="productsSection">
+  <div class="heading">
+    <div>
+      <h2 id="productsHeading">أحدث المنتجات</h2>
+      <p>منتجات البائعين المعروضة في السوق</p>
+    </div>
+  </div>
+  <div class="products" id="products"></div>
+</section>
 
 </main>
 
-<footer id="footer">
-
- <div class="container">
-
-  <div class="footer-grid">
-
-   <div class="footer-column">
-    <h3>EGYPT DEALS</h3>
-
-    <p style="color:#bdc5d0;line-height:1.9;font-size:13px">
-     أفضل المنتجات والعروض في مصر.
-     تسوق بذكاء ووفر أكثر.
-    </p>
-   </div>
-
-   <div class="footer-column">
-    <h3>روابط سريعة</h3>
-    <a href="index.html">الرئيسية</a>
-    <a href="#categories">الأقسام</a>
-    <a href="category.html?category=offers">العروض</a>
-    <a href="about.html">من نحن</a>
-   </div>
-
-   <div class="footer-column">
-    <h3>خدمة العملاء</h3>
-    <a href="contact.html">تواصل معنا</a>
-    <a href="privacy.html">سياسة الخصوصية</a>
-   </div>
-
+<footer>
+  <div class="footer-content">
+    <div class="footer-about">
+      <h3>MATARIA MARKET | سوق ماتاريا</h3>
+      <p>سوق ماتاريا منصة تجمع البائعين والمشترين في محافظة الدقهلية، وتساعد كل بائع على عرض منتجاته من خلال متجر مستقل.</p>
+    </div>
+    <div>
+      <h3>روابط مهمة</h3>
+      <div class="footer-links">
+        <a href="#categories">الأقسام</a>
+        <a href="#productsSection">المنتجات</a>
+        <a href="#ads">إعلانات الدقهلية</a>
+      </div>
+    </div>
+    <div>
+      <h3>خدمة العملاء</h3>
+      <div class="footer-links">
+        <a href="mailto:matariamarket284@gmail.com">تواصل معنا</a>
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">الشروط والأحكام</a>
+      </div>
+    </div>
   </div>
-
-  <p class="affiliate-note">
-   قد يحتوي الموقع على روابط تسويق بالعمولة.
-   قد نحصل على عمولة عند الشراء من خلال بعض هذه الروابط،
-   دون تكلفة إضافية عليك.
-  </p>
-
-  <div class="footer-bottom">
-   © 2026 Egypt Deals - جميع الحقوق محفوظة<br>
-   تسوق بذكاء .. ووفر أكثر ❤️
-  </div>
-
- </div>
+  <div class="copyright">© 2026 MATARIA MARKET - جميع الحقوق محفوظة</div>
 </footer>
 
-<!-- ملف قاعدة بيانات المنتجات -->
-<script src="./products.js"></script>
+<script src="products.js"></script>
 
 <script>
-
-/* =================================
-   1. CATEGORY IMAGE SLIDER
-================================= */
-
-const slideImages = [
- {
-  src:"./electronics-banner.jpg",
-  alt:"الإلكترونيات والتكنولوجيا"
- },
- {
-  src:"./fashion-banner.jpg",
-  alt:"الملابس والأزياء"
- },
- {
-  src:"./appliances-banner.jpg",
-  alt:"الأجهزة المنزلية"
- },
- {
-  src:"./makeup-banner.jpg",
-  alt:"المكياج والتجميل"
- },
- {
-  src:"./accessories-banner.jpg",
-  alt:"الإكسسوارات"
- }
+const MARKET_CATEGORIES = [
+  {id:"fashion",name:"ملابس وأحذية",icon:"👕"},
+  {id:"home",name:"أثاث المنزل",icon:"🛋️"},
+  {id:"electronics",name:"هواتف وأجهزة",icon:"📱"},
+  {id:"appliances",name:"أجهزة كهربائية",icon:"📺"},
+  {id:"kitchen",name:"أدوات منزلية ومطبخ",icon:"🍳"},
+  {id:"baby",name:"مستلزمات الأطفال",icon:"🧸"},
+  {id:"beauty",name:"جمال وعناية",icon:"💄"},
+  {id:"cars",name:"سيارات وقطع غيار",icon:"🚗"},
+  {id:"tools",name:"عدد ومعدات",icon:"🛠️"},
+  {id:"fruits",name:"فواكه وخضروات",icon:"🍎"},
+  {id:"fish",name:"أسماك ومجمدات",icon:"🐟"}
 ];
 
-const slideA = document.getElementById("categorySlideA");
-const slideB = document.getElementById("categorySlideB");
+function showCategories(){
+  const area=document.getElementById("categoriesList");
 
-let activeSlide = slideA;
-let nextSlide = slideB;
-let currentSlideIndex = 0;
-let availableSlides = [];
-let changingSlide = false;
-
-function preloadBanner(item){
-
- return new Promise(resolve=>{
-
-  const image = new Image();
-
-  image.onload = ()=>resolve(item);
-
-  image.onerror = ()=>{
-   console.warn("تعذر تحميل صورة البنر:",item.src);
-   resolve(null);
-  };
-
-  image.src = item.src;
-
- });
+  area.innerHTML=MARKET_CATEGORIES.map(category=>`
+    <a class="category"
+       href="category.html?category=${encodeURIComponent(category.id)}">
+      <span>${category.icon}</span>
+      <h3>${category.name}</h3>
+    </a>
+  `).join("");
 }
 
-async function initializeSlider(){
+function showProducts(list){
+  const area=document.getElementById("products");
 
- if(!slideA || !slideB) return;
-
- const loaded = await Promise.all(
-  slideImages.map(preloadBanner)
- );
-
- availableSlides = loaded.filter(Boolean);
-
- if(availableSlides.length === 0){
-
-  console.error("لم يتم تحميل صور السلايدر. راجع أسماء الملفات.");
-  return;
-
- }
-
- currentSlideIndex = 0;
-
- activeSlide.src = availableSlides[0].src;
- activeSlide.alt = availableSlides[0].alt;
-
- activeSlide.classList.add("is-visible");
- nextSlide.classList.remove("is-visible");
-
- if(availableSlides.length < 2) return;
-
- window.setInterval(changeBanner,3000);
-
-}
-
-function changeBanner(){
-
- if(changingSlide || availableSlides.length < 2) return;
-
- changingSlide = true;
-
- const nextIndex =
-  (currentSlideIndex + 1) % availableSlides.length;
-
- const item = availableSlides[nextIndex];
-
- nextSlide.onload = ()=>{
-  showNextBanner(nextIndex,item);
- };
-
- nextSlide.onerror = ()=>{
-  console.warn("تعذر عرض صورة البنر:",item.src);
-  changingSlide = false;
- };
-
- if(
-  nextSlide.getAttribute("src") === item.src &&
-  nextSlide.complete &&
-  nextSlide.naturalWidth > 0
- ){
-
-  showNextBanner(nextIndex,item);
-
- }else{
-
-  nextSlide.src = item.src;
-  nextSlide.alt = item.alt;
-
-  if(nextSlide.complete && nextSlide.naturalWidth > 0){
-   showNextBanner(nextIndex,item);
+  if(!Array.isArray(list)||list.length===0){
+    area.innerHTML='<div class="empty">لا توجد منتجات منشورة حاليًا.</div>';
+    return;
   }
 
- }
+  area.innerHTML=list.map(product=>{
+    const image=product.images&&product.images.length?product.images[0]:"";
+    const name=product.name||product.title||"منتج";
+    const store=product.storeName||"متجر";
+    const sellerArea=product.sellerArea||"";
+    const price=product.price??"";
 
+    return `
+      <article class="product" onclick="openProduct('${encodeURIComponent(product.id)}')">
+        <div class="product-image">
+          ${image?`<img src="${image}" alt="${escapeHTML(name)}">`:"🛍️"}
+        </div>
+        <div class="product-info">
+          <h3>${escapeHTML(name)}</h3>
+          <div class="price">${escapeHTML(String(price))} جنيه</div>
+          <div class="store">🏪 ${escapeHTML(store)}</div>
+          <div class="store">📍 ${escapeHTML(sellerArea)}</div>
+          <button class="open-product" type="button">عرض المنتج</button>
+        </div>
+      </article>
+    `;
+  }).join("");
 }
 
-function showNextBanner(index,item){
-
- if(!changingSlide) return;
-
- nextSlide.alt = item.alt;
-
- nextSlide.classList.add("is-visible");
- activeSlide.classList.remove("is-visible");
-
- const oldSlide = activeSlide;
-
- activeSlide = nextSlide;
- nextSlide = oldSlide;
-
- currentSlideIndex = index;
-
- window.setTimeout(()=>{
-  changingSlide = false;
- },850);
-
+function escapeHTML(value){
+  return String(value).replace(/[&<>"']/g,char=>({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+  })[char]);
 }
 
-initializeSlider();
-
-
-/* =================================
-   2. SEARCH
-================================= */
-
-const searchForm = document.getElementById("searchForm");
-const searchInput = document.getElementById("searchInput");
-
-function normalizeText(text){
-
- return text.toLowerCase().trim()
-  .replace(/[أإآ]/g,"ا")
-  .replace(/ة/g,"ه")
-  .replace(/ى/g,"ي");
-
+function openProduct(id){
+  window.location.href="product.html?id="+id;
 }
 
-const categoryKeywords = [
+function searchProducts(){
+  const value=document.getElementById("searchInput").value.trim();
 
- {
-  id:"electronics",
-  words:[
-   "الكترونيات",
-   "الكترونيه",
-   "موبايل",
-   "موبايلات",
-   "هواتف",
-   "تكنولوجيا",
-   "سماعات",
-   "شاشات"
-  ]
- },
-
- {
-  id:"fashion",
-  words:[
-   "ملابس",
-   "ملابس رجالي",
-   "ملابس حريمي",
-   "ازياء",
-   "موضه",
-   "تيشيرت",
-   "بنطلون",
-   "هودي"
-  ]
- },
-
- {
-  id:"home",
-  words:[
-   "اجهزه منزليه",
-   "اجهزه المنزل",
-   "الاجهزه",
-   "مطبخ",
-   "غساله",
-   "ثلاجه",
-   "خلاط"
-  ]
- },
-
- {
-  id:"accessories",
-  words:[
-   "اكسسوارات",
-   "اكسسوار",
-   "ساعه",
-   "ساعات",
-   "شنط",
-   "نظارات",
-   "محافظ"
-  ]
- },
-
- {
-  id:"beauty",
-  words:[
-   "مكياج",
-   "تجميل",
-   "ميك اب",
-   "عنايه بالبشره",
-   "عطور",
-   "مستحضرات تجميل"
-  ]
- },
-
- {
-  id:"offers",
-  words:[
-   "العروض",
-   "عروض",
-   "كل المنتجات",
-   "جميع المنتجات",
-   "كل الاقسام",
-   "الكل"
-  ]
- }
-
-];
-
-if(searchForm && searchInput){
-
- searchForm.addEventListener("submit",event=>{
-
-  event.preventDefault();
-
-  const originalQuery = searchInput.value.trim();
-  const query = normalizeText(originalQuery);
-
-  if(!query){
-   searchInput.focus();
-   return;
+  if(!value){
+    document.getElementById("productsHeading").textContent="أحدث المنتجات";
+    showProducts(Array.isArray(ED_PRODUCTS)?ED_PRODUCTS:[]);
+    return;
   }
 
-  const match = categoryKeywords.find(category=>
-   category.words.some(word=>{
+  const results=typeof ED_searchProducts==="function"
+    ? ED_searchProducts(value)
+    : [];
 
-    const normalizedWord = normalizeText(word);
-
-    return (
-     normalizedWord === query ||
-     query.includes(normalizedWord)
-    );
-
-   })
-  );
-
-  if(match){
-
-   // البحث باسم قسم يفتح القسم مباشرة
-   window.location.href =
-    "category.html?category="+
-    encodeURIComponent(match.id);
-
-  }else{
-
-   // البحث باسم منتج يبحث داخل جميع المنتجات
-   window.location.href =
-    "category.html?category=all&q="+
-    encodeURIComponent(originalQuery);
-
-  }
-
- });
-
+  document.getElementById("productsHeading").textContent="نتائج البحث";
+  showProducts(results);
+  document.getElementById("productsSection").scrollIntoView({behavior:"smooth"});
 }
 
+document.getElementById("searchInput").addEventListener("keydown",event=>{
+  if(event.key==="Enter") searchProducts();
+});
+
+showCategories();
+
+if(typeof ED_PRODUCTS!=="undefined" && Array.isArray(ED_PRODUCTS)){
+  showProducts(ED_PRODUCTS);
+}else{
+  document.getElementById("products").innerHTML=
+    '<div class="empty">تعذر تحميل بيانات المنتجات. تأكد من وجود ملف products.js.</div>';
+}
 </script>
 
 </body>
