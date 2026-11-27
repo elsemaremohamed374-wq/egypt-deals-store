@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="-SISVpQEblM5ZlyL2SlpM6J9ZKlx0VTJKQlv87eVcDA">
 
-<العنوان>عروض مصر | أفضل العروض في مصر</title>
-<meta name="description" content="اكتشف أفضل المنتجات والعروض في مصر. إلكترونيات وملابس ومستلزمات منزلية ومكياج وإكسسوارات بأسعار مميزة.">
+<title>EGYPT DEALS | أفضل العروض في مصر</title>
+<meta name="description" content="اكتشف أفضل المنتجات والعروض في مصر. إلكترونيات وملابس وأجهزة منزلية ومكياج وإكسسوارات بأسعار مميزة.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0b1420">
 
@@ -16,10 +16,10 @@
 
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="عروض مصر">
+<meta name="apple-mobile-web-app-title" content="EGYPT DEALS">
 
 <style>
-:جذر{
+:root{
  --bg:#0b1420;
  --panel:#111e2e;
  --gold:#e9b943;
@@ -30,87 +30,87 @@
 *{
  box-sizing:border-box;
  margin:0;
- الحشو: 0
+ padding:0
 }
 
 html{scroll-behavior:smooth}
 
-جسم{
+body{
  font-family:Arial,Tahoma,sans-serif;
- الخلفية: متغير(--bg)؛
- اللون: متغير (--أبيض)
+ background:var(--bg);
+ color:var(--white)
 }
 
 a{text-decoration:none;color:inherit}
-زر، إدخال {نوع الخط: موروث}
+button,input{font-family:inherit}
 
-.حاوية{
- العرض: 94%؛
- أقصى عرض: 1450 بكسل؛
+.container{
+ width:94%;
+ max-width:1450px;
  margin:auto
 }
 
-رأس الصفحة {
- الخلفية: #0b1420؛
+header{
+ background:#0b1420;
  border-bottom:1px solid #80642d;
- الموضع: ثابت؛
- أعلى: 0؛
- مؤشر z: 100
+ position:sticky;
+ top:0;
+ z-index:100
 }
 
 .topbar{
- الحد الأدنى للارتفاع: 75 بكسل؛
+ min-height:75px;
  display:flex;
  justify-content:space-between;
  align-items:center;
- الفجوة: 20 بكسل
+ gap:20px
 }
 
 .logo{
  display:flex;
  align-items:center;
  flex-shrink:0;
- اللون: متغير (--ذهبي)؛
- حجم الخط: 25 بكسل؛
- وزن الخط: 900؛
- تباعد الأحرف: 1 بكسل؛
+ color:var(--gold);
+ font-size:25px;
+ font-weight:900;
+ letter-spacing:1px;
  white-space:nowrap
 }
 
-.يبحث{
+.search{
  flex:1;
- الحد الأقصى للعرض: 480 بكسل؛
- الموضع: نسبي
+ max-width:480px;
+ position:relative
 }
 
 .search input{
- العرض: 100%؛
- الحشو: 14 بكسل 22 بكسل؛
+ width:100%;
+ padding:14px 22px;
  border-radius:30px;
  border:1px solid #ddd;
- مخطط تفصيلي: لا شيء؛
- حجم الخط: 14 بكسل
+ outline:none;
+ font-size:14px
 }
 
-زر البحث {
- الموضع: مطلق؛
- اليسار: 4 بكسل؛
- أعلى: 4 بكسل؛
- أسفل: 4 بكسل؛
- العرض: 45 بكسل؛
+.search button{
+ position:absolute;
+ left:4px;
+ top:4px;
+ bottom:4px;
+ width:45px;
  border:0;
  border-radius:25px;
- الخلفية: متغير(--ذهبي)؛
- المؤشر: مؤشر؛
- حجم الخط: 19 بكسل
+ background:var(--gold);
+ cursor:pointer;
+ font-size:19px
 }
 
 .header-links{
  display:flex;
- الفجوة: 22 بكسل؛
+ gap:22px;
  align-items:center;
- اللون: #eee;
- حجم الخط: 14 بكسل
+ color:#eee;
+ font-size:14px
 }
 
 .header-links a:hover,
@@ -121,49 +121,49 @@ nav{border-top:1px solid #202d3b}
 .nav-links{
  display:flex;
  justify-content:center;
- الفجوة: 35 بكسل؛
- الحشو: 15 بكسل 0؛
- حجم الخط: 15 بكسل؛
- وزن الخط: عريض
+ gap:35px;
+ padding:15px 0;
+ font-size:15px;
+ font-weight:bold
 }
 
 .nav-links a.active{
- الخلفية: متغير(--ذهبي)؛
- اللون: #17202c؛
- الحشو: 10 بكسل 18 بكسل؛
+ background:var(--gold);
+ color:#17202c;
+ padding:10px 18px;
  border-radius:12px
 }
 
-.بطل{
- الحد الأدنى للارتفاع: 360 بكسل؛
+.hero{
+ min-height:360px;
  margin:22px auto 35px;
  border:1px solid #65512e;
  border-radius:18px;
  overflow:hidden;
- الموضع: نسبي؛
+ position:relative;
  display:flex;
  align-items:center;
- الحشو: 45 بكسل؛
- الخلفية: #0b1420؛
- العزل: عزل
+ padding:45px;
+ background:#0b1420;
+ isolation:isolate
 }
 
 .hero-bg{
- الموضع: مطلق؛
+ position:absolute;
  inset:0;
- العرض: 100%؛
- الارتفاع: 100%؛
+ width:100%;
+ height:100%;
  object-fit:contain;
  object-position:center;
- مؤشر z: -2
+ z-index:-2
 }
 
 .hero:after{
- محتوى:""؛
- الموضع: مطلق؛
+ content:"";
+ position:absolute;
  inset:0;
- الخلفية: تدرج خطي
-  270 درجة،
+ background:linear-gradient(
+  270deg,
   rgba(5,12,23,.78),
   rgba(5,12,23,.35) 42%,
   rgba(5,12,23,.03)
@@ -173,84 +173,84 @@ nav{border-top:1px solid #202d3b}
 }
 
 .hero-content{
- أقصى عرض: 620 بكسل؛
- الموضع: نسبي؛
- مؤشر z: 1
+ max-width:620px;
+ position:relative;
+ z-index:1
 }
 
 .hero-label{
  display:inline-block;
- الخلفية: متغير(--ذهبي)؛
- اللون: #101827؛
- الحشو: 9 بكسل 22 بكسل؛
+ background:var(--gold);
+ color:#101827;
+ padding:9px 22px;
  border-radius:12px;
- وزن الخط: عريض؛
- حجم الخط: 19 بكسل؛
+ font-weight:bold;
+ font-size:19px;
  margin-bottom:14px
 }
 
 .hero h1{
- حجم الخط:clamp(32px,5vw,55px);
- ارتفاع السطر: 1.5؛
- وزن الخط: 900؛
- ظل النص: 0 3 بكسل 10 بكسل #000
+ font-size:clamp(32px,5vw,55px);
+ line-height:1.5;
+ font-weight:900;
+ text-shadow:0 3px 10px #000
 }
 
 .hero h1 span{color:var(--gold)}
 
 .hero p{
- اللون:#fff;
- حجم الخط: 17 بكسل؛
- ارتفاع السطر: 2؛
+ color:#fff;
+ font-size:17px;
+ line-height:2;
  margin:10px 0 22px;
- ظل النص: 0 2 بكسل 5 بكسل #000
+ text-shadow:0 2px 5px #000
 }
 
 .main-btn{
  display:inline-block;
- الخلفية: متغير(--ذهبي)؛
- اللون: #121c2a؛
- الحشو: 14 بكسل 30 بكسل؛
+ background:var(--gold);
+ color:#121c2a;
+ padding:14px 30px;
  border-radius:30px;
- وزن الخط: عريض؛
- حجم الخط: 17 بكسل؛
- الانتقال: 0.2 ثانية
+ font-weight:bold;
+ font-size:17px;
+ transition:.2s
 }
 
 .main-btn:hover{
- الخلفية: #ffcf5c؛
+ background:#ffcf5c;
  transform:translateY(-3px)
 }
 
 .section-title{
- حجم الخط: 25 بكسل؛
+ font-size:25px;
  margin:35px 0 20px;
  padding-right:12px;
  border-right:4px solid var(--gold)
 }
 
-.فئات{
+.categories{
  display:grid;
  grid-template-columns:repeat(4,minmax(0,1fr));
- الفجوة: 14 بكسل
+ gap:14px
 }
 
-.فئة{
- العرض: 100%؛
- الحد الأدنى للارتفاع: 135 بكسل؛
+.category{
+ width:100%;
+ min-height:135px;
  border:0;
  border-radius:14px;
- الحشو: 20 بكسل؛
+ padding:20px;
  display:flex;
  flex-direction:column;
  justify-content:center;
  align-items:center;
- الفجوة: 12 بكسل؛
- اللون: #111؛
- حجم الخط: 19 بكسل؛
- وزن الخط: عريض؛
- المؤشر: مؤشر؛
- الانتقال: 0.25 ثانية؛
+ gap:12px;
+ color:#111;
+ font-size:19px;
+ font-weight:bold;
+ cursor:pointer;
+ transition:.25s;
  text-decoration:none
 }
 
@@ -270,52 +270,52 @@ nav{border-top:1px solid #202d3b}
 .cat6{background:linear-gradient(135deg,#f5d477,#fff0b8)}
 
 .category-slider{
- الموضع: نسبي؛
- العرض: 100%؛
- الارتفاع: 260 بكسل؛
+ position:relative;
+ width:100%;
+ height:260px;
  margin:30px 0;
  overflow:hidden;
  border-radius:18px;
  border:1px solid #80642d;
- الخلفية: #111e2e؛
- العزل: عزل
+ background:#111e2e;
+ isolation:isolate
 }
 
 .category-slide{
- الموضع: مطلق؛
+ position:absolute;
  inset:0;
- العرض: 100%؛
- الارتفاع: 100%؛
+ width:100%;
+ height:100%;
  object-fit:cover;
  object-position:center;
  display:block;
- الشفافية: 0؛
+ opacity:0;
  transition:opacity .8s ease-in-out;
- سوف يتغير: الشفافية؛
- رؤية الوجه الخلفي: مخفية
+ will-change:opacity;
+ backface-visibility:hidden
 }
 
 .category-slide.is-visible{
- الشفافية: 1؛
- مؤشر z: 2
+ opacity:1;
+ z-index:2
 }
 
 .category-slider img{pointer-events:none}
 
-.منتجات{
+.products{
  display:grid;
  grid-template-columns:repeat(4,minmax(0,1fr));
- الفجوة: 16 بكسل؛
+ gap:16px;
  margin-bottom:45px
 }
 
 .product-card{
- الخلفية: #111e2e؛
+ background:#111e2e;
  border:1px solid #344254;
  border-radius:15px;
  overflow:hidden;
- الانتقال: 0.25 ثانية؛
- الحد الأدنى للعرض: 0
+ transition:.25s;
+ min-width:0
 }
 
 .product-card:hover{
@@ -324,106 +324,106 @@ nav{border-top:1px solid #202d3b}
 }
 
 .product-gallery{
- الحشو: 12 بكسل؛
- الخلفية:#fff
+ padding:12px;
+ background:#fff
 }
 
 .main-product-image{
- العرض: 100%؛
- الارتفاع: 220 بكسل؛
+ width:100%;
+ height:220px;
  object-fit:contain;
  display:block;
  border-radius:9px;
- الخلفية:#fff
+ background:#fff
 }
 
 .product-thumbnails{
  display:flex;
- الفجوة: 8 بكسل؛
+ gap:8px;
  margin-top:10px;
  justify-content:center
 }
 
 .product-thumbnail{
- العرض: 55 بكسل؛
- الارتفاع: 55 بكسل؛
- الحشو: 3 بكسل؛
+ width:55px;
+ height:55px;
+ padding:3px;
  border:2px solid #ddd;
  border-radius:8px;
- الخلفية:#fff;
- المؤشر: مؤشر؛
+ background:#fff;
+ cursor:pointer;
  overflow:hidden
 }
 
 .product-thumbnail.active{border-color:#d5a52e}
 
 .product-thumbnail img{
- العرض: 100%؛
- الارتفاع: 100%؛
+ width:100%;
+ height:100%;
  object-fit:contain
 }
 
 .product-info{padding:15px}
 
 .product-title{
- حجم الخط: 15 بكسل؛
- ارتفاع السطر: 1.8؛
- الحد الأدنى للارتفاع: 80 بكسل؛
+ font-size:15px;
+ line-height:1.8;
+ min-height:80px;
  margin-bottom:10px
 }
 
 .product-rating{
- اللون: #ffc83d؛
- حجم الخط: 13 بكسل؛
+ color:#ffc83d;
+ font-size:13px;
  margin-bottom:12px
 }
 
 .product-price{
  display:flex;
  align-items:center;
- الفجوة: 9 بكسل؛
+ gap:9px;
  flex-wrap:wrap;
  margin-bottom:14px
 }
 
-السعر الحالي
- اللون: متغير (--ذهبي)؛
- حجم الخط: 23 بكسل؛
- وزن الخط: 900
+.current-price{
+ color:var(--gold);
+ font-size:23px;
+ font-weight:900
 }
 
 .old-price{
- اللون: #9ca6b5؛
+ color:#9ca6b5;
  text-decoration:line-through;
- حجم الخط: 14 بكسل
+ font-size:14px
 }
 
 .discount-badge{
- الخلفية: #8d2525؛
- اللون:#fff;
- الحشو: 5 بكسل 9 بكسل؛
+ background:#8d2525;
+ color:#fff;
+ padding:5px 9px;
  border-radius:6px;
- حجم الخط: 12 بكسل؛
- وزن الخط: عريض
+ font-size:12px;
+ font-weight:bold
 }
 
 .buy-btn{
  display:block;
  text-align:center;
- الخلفية: متغير(--ذهبي)؛
- اللون: #101827؛
- الحشو: 12 بكسل؛
+ background:var(--gold);
+ color:#101827;
+ padding:12px;
  border-radius:9px;
- وزن الخط: عريض؛
- الانتقال: 0.2 ثانية
+ font-weight:bold;
+ transition:.2s
 }
 
 .buy-btn:hover{background:#ffcf5c}
 
 .product-note{
- اللون: #aeb9c8؛
- حجم الخط: 11 بكسل؛
- ارتفاع السطر: 1.8؛
+ color:#aeb9c8;
+ font-size:11px;
+ line-height:1.8;
  margin-top:12px
 }
 
@@ -431,47 +431,47 @@ nav{border-top:1px solid #202d3b}
  display:flex;
  justify-content:space-between;
  align-items:center;
- الفجوة: 25 بكسل؛
- الخلفية: #111e2e؛
+ gap:25px;
+ background:#111e2e;
  border:1px solid #344254;
  border-radius:17px;
- الحشو: 30 بكسل؛
+ padding:30px;
  margin:40px 0
 }
 
 .newsletter h2{
- اللون: متغير (--ذهبي)؛
+ color:var(--gold);
  margin-bottom:10px
 }
 
 .newsletter p{
- اللون: #d1d6de؛
- ارتفاع السطر: 1.8
+ color:#d1d6de;
+ line-height:1.8
 }
 
-تذييل {
- الخلفية: #070d16؛
+footer{
+ background:#070d16;
  border-top:1px solid #80642d;
- الحشو: 40 بكسل 0 20 بكسل
+ padding:40px 0 20px
 }
 
 .footer-grid{
  display:grid;
  grid-template-columns:repeat(3,1fr);
- الفجوة: 30 بكسل؛
- الحشو السفلي: 25 بكسل
+ gap:30px;
+ padding-bottom:25px
 }
 
 .footer-column h3{
- اللون: متغير (--ذهبي)؛
+ color:var(--gold);
  margin-bottom:15px
 }
 
 .footer-column a{
  display:block;
- اللون: #c5cbd4؛
+ color:#c5cbd4;
  margin:10px 0;
- حجم الخط: 14 بكسل
+ font-size:14px
 }
 
 .footer-column a:hover{color:var(--gold)}
@@ -480,57 +480,57 @@ nav{border-top:1px solid #202d3b}
  border-top:1px solid #263342;
  padding-top:20px;
  text-align:center;
- اللون: #abb3bf؛
- حجم الخط: 13 بكسل؛
- ارتفاع السطر: 2
+ color:#abb3bf;
+ font-size:13px;
+ line-height:2
 }
 
 .affiliate-note{
- اللون: #abb3bf؛
- حجم الخط: 12 بكسل؛
- ارتفاع السطر: 1.9؛
+ color:#abb3bf;
+ font-size:12px;
+ line-height:1.9;
  text-align:center;
  margin:15px auto;
- أقصى عرض: 850 بكسل
+ max-width:850px
 }
 
-زر: التركيز عليه مرئي،
+button:focus-visible,
 a:focus-visible,
 input:focus-visible{
  outline:2px solid var(--gold);
- إزاحة المخطط الخارجي: 3 بكسل
+ outline-offset:3px
 }
 
 @media(max-width:850px){
 
  .topbar{
   flex-wrap:wrap;
-  الحشو: 15 بكسل 0
+  padding:15px 0
  }
 
  .logo{font-size:22px}
 
- .يبحث{
-  رقم الطلب: 3؛
-  الحد الأقصى للعرض: لا شيء؛
-  أساس المرونة: 100%
+ .search{
+  order:3;
+  max-width:none;
+  flex-basis:100%
  }
 
  .header-links{
-  الفجوة: 12 بكسل؛
-  حجم الخط: 12 بكسل
+  gap:12px;
+  font-size:12px
  }
 
  .nav-links{
   justify-content:center;
-  الفجوة: 17 بكسل؛
-  حجم الخط: 13 بكسل؛
+  gap:17px;
+  font-size:13px;
   flex-wrap:wrap
  }
 
- .بطل{
-  الحد الأدنى للارتفاع: 290 بكسل؛
-  الحشو: 28 بكسل
+ .hero{
+  min-height:290px;
+  padding:28px
  }
 
  .categories{grid-template-columns:repeat(2,1fr)}
@@ -547,7 +547,7 @@ input:focus-visible{
 
 @media(max-width:600px){
  .category-slider{
-  الارتفاع: 170 بكسل؛
+  height:170px;
   margin:22px 0
  }
 }
@@ -559,16 +559,16 @@ input:focus-visible{
  .header-links{display:none}
 
  .nav-links{
-  الفجوة: 13 بكسل؛
-  حجم الخط: 12 بكسل؛
-  الحشو: 13 بكسل 0
+  gap:13px;
+  font-size:12px;
+  padding:13px 0
  }
 
  .nav-links a.active{padding:8px 12px}
 
- .بطل{
-  الحد الأدنى للارتفاع: 250 بكسل؛
-  الحشو: 20 بكسل؛
+ .hero{
+  min-height:250px;
+  padding:20px;
   margin-top:15px
  }
 
@@ -578,16 +578,16 @@ input:focus-visible{
  .hero-label{font-size:15px}
 
  .main-btn{
-  الحشو: 11 بكسل 22 بكسل؛
-  حجم الخط: 14 بكسل
+  padding:11px 22px;
+  font-size:14px
  }
 
  .section-title{font-size:20px}
 
- .فئة{
-  الحد الأدنى للارتفاع: 115 بكسل؛
-  حجم الخط: 15 بكسل؛
-  الحشو: 12 بكسل 5 بكسل
+ .category{
+  min-height:115px;
+  font-size:15px;
+  padding:12px 5px
  }
 
  .category .emoji{font-size:32px}
@@ -596,7 +596,7 @@ input:focus-visible{
 
  .footer-grid{
   grid-template-columns:1fr 1fr;
-  الفجوة: 15 بكسل
+  gap:15px
  }
 
  .footer-column h3{font-size:15px}
@@ -607,15 +607,15 @@ input:focus-visible{
  .main-product-image{height:160px}
 
  .product-thumbnail{
-  العرض: 43 بكسل؛
-  الارتفاع: 43 بكسل
+  width:43px;
+  height:43px
  }
 
  .product-info{padding:11px}
 
  .product-title{
-  حجم الخط: 13 بكسل؛
-  الحد الأدنى للارتفاع: 95 بكسل
+  font-size:13px;
+  min-height:95px
  }
 
  .current-price{font-size:19px}
@@ -634,7 +634,7 @@ input:focus-visible{
 
   <div class="topbar">
 
-   <a href="index.html" class="logo">عروض مصر</a>
+   <a href="index.html" class="logo">EGYPT DEALS</a>
 
    <div class="header-links">
     <a href="#categories">الأقسام</a>
@@ -643,12 +643,12 @@ input:focus-visible{
 
    <form class="search" id="searchForm" role="search">
     <input
-     اكتب="بحث"
+     type="search"
      id="searchInput"
      placeholder="ابحث عن قسم أو منتج..."
      aria-label="ابحث عن قسم أو منتج"
     >
-    <button type="submit" aria-label="إرسال">⌕</button>
+    <button type="submit" aria-label="بحث">⌕</button>
    </form>
 
   </div>
@@ -682,13 +682,13 @@ input:focus-visible{
    <span class="hero-label">اكتشف</span>
 
    <h1>
-    أفضل انعكاس<br>
+    أفضل العروض<br>
     <span>في مصر</span>
    </h1>
 
    <p>
-    منتجات مميزة.. أسعار أفضل.. تجربة التسوق أسهل.
-    اكتشف اختيارك في مكان واحد.
+    منتجات مميزة.. أسعار أفضل.. تجربة تسوق أسهل.
+    اكتشف اختياراتك في مكان واحد.
    </p>
 
    <a href="category.html?category=offers" class="main-btn">اكتشف العروض 🛒</a>
@@ -696,19 +696,19 @@ input:focus-visible{
   </div>
  </section>
 
- <h2 class="section-title" id="categories">التسوق حسب القسم</h2>
+ <h2 class="section-title" id="categories">تسوق حسب القسم</h2>
 
  <section class="categories">
 
   <a class="category cat1" href="category.html?category=electronics">
    <div class="emoji">📱</div>
-   أخبار
+   إلكترونيات
    <small>اكتشف القسم ←</small>
   </a>
 
   <a class="category cat2" href="category.html?category=fashion">
    <div class="emoji">👕</div>
-   رجال وعرق
+   ملابس وأزياء
    <small>اكتشف القسم ←</small>
   </a>
 
@@ -720,7 +720,7 @@ input:focus-visible{
 
   <a class="category cat4" href="category.html?category=accessories">
    <div class="emoji">🎧</div>
-   راب
+   إكسسوارات
    <small>اكتشف القسم ←</small>
   </a>
 
@@ -732,7 +732,7 @@ input:focus-visible{
 
   <a class="category cat6" href="category.html?category=offers">
    <div class="emoji">🔥</div>
-   جميع الأسعار
+   جميع العروض
    <small>اكتشف كل المنتجات ←</small>
   </a>
 
@@ -744,7 +744,7 @@ input:focus-visible{
    id="categorySlideA"
    class="category-slide is-visible"
    src="./electronics-banner.jpg"
-   alt="عروض المنتجات الالكترونية"
+   alt="عروض ومنتجات الإلكترونيات"
   >
 
   <img
@@ -759,21 +759,21 @@ input:focus-visible{
 
  <h2 class="section-title" id="products">منتجات مختارة</h2>
 
- <!-- تظهر بوضوح المنتجات من ملف Products.js -->
- <قسم
+ <!-- المنتجات ستظهر تلقائياً من ملف products.js -->
+ <section
   class="products"
   id="productList"
-  aria-live="مهذب"
- </section>
+  aria-live="polite"
+ ></section>
 
  <section class="newsletter">
 
   <div>
-   <h2>عروض مصر</h2>
+   <h2>EGYPT DEALS</h2>
 
    <p>
     اكتشف المنتجات والعروض في مكان واحد.<br>
-    المزيد من المنتجات المميزة.
+    قريباً المزيد من العروض والمنتجات المميزة.
    </p>
   </div>
 
@@ -788,11 +788,11 @@ input:focus-visible{
   <div class="footer-grid">
 
    <div class="footer-column">
-    <h3>عروض مصر</h3>
+    <h3>EGYPT DEALS</h3>
 
     <p style="color:#bdc5d0;line-height:1.9;font-size:13px">
      أفضل المنتجات والعروض في مصر.
-     التسوق بذكاء ووفر أكثر.
+     تسوق بذكاء ووفر أكثر.
     </p>
    </div>
 
@@ -814,12 +814,12 @@ input:focus-visible{
 
   <p class="affiliate-note">
    قد يحتوي الموقع على روابط تسويق بالعمولة.
-   يمكن أن تحصل على عمولة عند الشراء من خلال بعض هذه الروابط،
+   قد نحصل على عمولة عند الشراء من خلال بعض هذه الروابط،
    دون تكلفة إضافية عليك.
   </p>
 
   <div class="footer-bottom">
-   © 2026 إيجيبت ديلز - جميع الحقوق محفوظة<br>
+   © 2026 Egypt Deals - جميع الحقوق محفوظة<br>
    تسوق بذكاء .. ووفر أكثر ❤️
   </div>
 
@@ -832,13 +832,13 @@ input:focus-visible{
 <script>
 
 /* =================================
-   1. شريط تمرير صور الفئات
+   1. CATEGORY IMAGE SLIDER
 ================================= */
 
 const slideImages = [
  {
   src:"./electronics-banner.jpg",
-  alt:"الإلكترونيات التكنولوجية"
+  alt:"الإلكترونيات والتكنولوجيا"
  },
  {
   src:"./fashion-banner.jpg",
@@ -854,7 +854,7 @@ const slideImages = [
  },
  {
   src:"./accessories-banner.jpg",
-  alt:"التوسعات"
+  alt:"الإكسسوارات"
  }
 ];
 
@@ -867,9 +867,9 @@ let currentSlideIndex = 0;
 let availableSlides = [];
 let changingSlide = false;
 
-دالة preloadBanner(item){
+function preloadBanner(item){
 
- أعد وعدًا جديدًا (حل => {
+ return new Promise(resolve=>{
 
   const image = new Image();
 
@@ -877,7 +877,7 @@ let changingSlide = false;
 
   image.onerror = ()=>{
    console.warn("تعذر تحميل صورة البنر:",item.src);
-   حل (null)؛
+   resolve(null);
   };
 
   image.src = item.src;
@@ -887,7 +887,7 @@ let changingSlide = false;
 
 async function initializeSlider(){
 
- إذا لم تكن الشريحة A أو الشريحة B موجودة، فقم بالخروج.
+ if(!slideA || !slideB) return;
 
  const loaded = await Promise.all(
   slideImages.map(preloadBanner)
@@ -895,10 +895,10 @@ async function initializeSlider(){
 
  availableSlides = loaded.filter(Boolean);
 
- إذا كان عدد الشرائح المتاحة يساوي صفرًا {
+ if(availableSlides.length === 0){
 
-  console.error("لم يتم تحميل صور السلايدر. أسماء الملفات.");
-  يعود؛
+  console.error("لم يتم تحميل صور السلايدر. راجع أسماء الملفات.");
+  return;
 
  }
 
@@ -910,17 +910,17 @@ async function initializeSlider(){
  activeSlide.classList.add("is-visible");
  nextSlide.classList.remove("is-visible");
 
- إذا كان عدد الشرائح المتاحة أقل من 2، فقم بالخروج.
+ if(availableSlides.length < 2) return;
 
  window.setInterval(changeBanner,3000);
 
 }
 
-دالة تغيير الشعار(){
+function changeBanner(){
 
- إذا كان (changeingSlide || availableSlides.length < 2) فقم بالخروج؛
+ if(changingSlide || availableSlides.length < 2) return;
 
- تغيير الشريحة = صحيح؛
+ changingSlide = true;
 
  const nextIndex =
   (currentSlideIndex + 1) % availableSlides.length;
@@ -933,10 +933,10 @@ async function initializeSlider(){
 
  nextSlide.onerror = ()=>{
   console.warn("تعذر عرض صورة البنر:",item.src);
-  تغيير الشريحة = خطأ؛
+  changingSlide = false;
  };
 
- لو(
+ if(
   nextSlide.getAttribute("src") === item.src &&
   nextSlide.complete &&
   nextSlide.naturalWidth > 0
@@ -944,12 +944,12 @@ async function initializeSlider(){
 
   showNextBanner(nextIndex,item);
 
- }آخر{
+ }else{
 
   nextSlide.src = item.src;
   nextSlide.alt = item.alt;
 
-  إذا كانت الشريحة التالية مكتملة وكان عرضها الطبيعي أكبر من الصفر،
+  if(nextSlide.complete && nextSlide.naturalWidth > 0){
    showNextBanner(nextIndex,item);
   }
 
@@ -957,9 +957,9 @@ async function initializeSlider(){
 
 }
 
-دالة عرض البانر التالي(الفهرس، العنصر){
+function showNextBanner(index,item){
 
- إذا لم يكن تغيير الشريحة (changeingSlide) صحيحًا، فقم بالخروج من البرنامج.
+ if(!changingSlide) return;
 
  nextSlide.alt = item.alt;
 
@@ -974,7 +974,7 @@ async function initializeSlider(){
  currentSlideIndex = index;
 
  window.setTimeout(()=>{
-  تغيير الشريحة = خطأ؛
+  changingSlide = false;
  },850);
 
 }
@@ -983,17 +983,17 @@ initializeSlider();
 
 
 /* =================================
-   2. البحث
+   2. SEARCH
 ================================= */
 
 const searchForm = document.getElementById("searchForm");
 const searchInput = document.getElementById("searchInput");
 
-دالة normalizeText(text){
+function normalizeText(text){
 
- أعد النص بعد تحويله إلى أحرف صغيرة ثم حذف المسافات الزائدة.
+ return text.toLowerCase().trim()
   .replace(/[أإآ]/g,"ا")
-  .replace(/ه/g,"ه")
+  .replace(/ة/g,"ه")
   .replace(/ى/g,"ي");
 
 }
@@ -1001,86 +1001,86 @@ const searchInput = document.getElementById("searchInput");
 const categoryKeywords = [
 
  {
-  id: "electronics",
-  كلمات:[
-   "أبوسات"،
-   "أغلقه"،
-   "الجمهور"،
-   "فورات"،
-   "هواه و"
-   "إضافة"،
-   "سونات"
-   "بورات"
+  id:"electronics",
+  words:[
+   "الكترونيات",
+   "الكترونيه",
+   "موبايل",
+   "موبايلات",
+   "هواتف",
+   "تكنولوجيا",
+   "سماعات",
+   "شاشات"
   ]
  },
 
  {
-  id: "fashion",
-  كلمات:[
-   "مغلق"،
-   "السفر الدولي"
-   "مركز العلوم الاجتماعية،"
-   "برنامج"،
-   "موده"،
-   "تي شيرت"
-   "بنتلون"
-   "هيجود"
+  id:"fashion",
+  words:[
+   "ملابس",
+   "ملابس رجالي",
+   "ملابس حريمي",
+   "ازياء",
+   "موضه",
+   "تيشيرت",
+   "بنطلون",
+   "هودي"
   ]
  },
 
  {
-  id: "home",
-  كلمات:[
-   "اذهبه بهيه"،
-   "أفههاها"
-   "والاتصاله"
-   "الجنوب"،
-   "ساهالا"
-   "ثجوه"
-   "كلاط"
+  id:"home",
+  words:[
+   "اجهزه منزليه",
+   "اجهزه المنزل",
+   "الاجهزه",
+   "مطبخ",
+   "غساله",
+   "ثلاجه",
+   "خلاط"
   ]
  },
 
  {
-  id: "accessories",
-  كلمات:[
-   "سغاوات"،
-   "سورا"،
-   "سعيه"،
-   "ن"
-   "شنط"،
-   "الإنذار"،
-   "مكاج"
+  id:"accessories",
+  words:[
+   "اكسسوارات",
+   "اكسسوار",
+   "ساعه",
+   "ساعات",
+   "شنط",
+   "نظارات",
+   "محافظ"
   ]
  },
 
  {
-  id: "beauty",
-  كلمات:[
-   "الجانب"،
-   "تتوما"
-   "ميك ساب"،
-   "عنايه بالأفضله"
-   "عبور"،
-   "العودة"
+  id:"beauty",
+  words:[
+   "مكياج",
+   "تجميل",
+   "ميك اب",
+   "عنايه بالبشره",
+   "عطور",
+   "مستحضرات تجميل"
   ]
  },
 
  {
-  id: "offers",
-  كلمات:[
-   "العرض"
-   "عرض"
-   "منتجات كل"
-   "التفسير الشامل"
-   "السلامة"
+  id:"offers",
+  words:[
+   "العروض",
+   "عروض",
+   "كل المنتجات",
+   "جميع المنتجات",
+   "كل الاقسام",
    "الكل"
   ]
  }
 
 ];
 
-إذا كان (نموذج البحث && حقل البحث) {
+if(searchForm && searchInput){
 
  searchForm.addEventListener("submit",event=>{
 
@@ -1089,9 +1089,9 @@ const categoryKeywords = [
   const originalQuery = searchInput.value.trim();
   const query = normalizeText(originalQuery);
 
-  إذا لم يتم تنفيذ الاستعلام {
+  if(!query){
    searchInput.focus();
-   يعود؛
+   return;
   }
 
   const match = categoryKeywords.find(category=>
@@ -1099,7 +1099,7 @@ const categoryKeywords = [
 
     const normalizedWord = normalizeText(word);
 
-    يعود (
+    return (
      normalizedWord === query ||
      query.includes(normalizedWord)
     );
@@ -1107,16 +1107,16 @@ const categoryKeywords = [
    })
   );
 
-  إذا (تطابق) {
+  if(match){
 
    // البحث باسم قسم يفتح القسم مباشرة
    window.location.href =
     "category.html?category="+
     encodeURIComponent(match.id);
 
-  }آخر{
+  }else{
 
-   // البحث باسم منتج متنقل داخل جميع المنتجات
+   // البحث باسم منتج يبحث داخل جميع المنتجات
    window.location.href =
     "category.html?category=all&q="+
     encodeURIComponent(originalQuery);
@@ -1130,4 +1130,4 @@ const categoryKeywords = [
 </script>
 
 </body>
-  </html>
+</html>
